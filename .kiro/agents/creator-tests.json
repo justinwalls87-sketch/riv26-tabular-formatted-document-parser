@@ -14,7 +14,10 @@
                           "knowledge"
                       ],
     "allowedTools":  [
-                         "@kirocrew-core/autonudge_stop"
+                         "read",
+                         "write",
+                         "@kirocrew-core/autonudge_stop",
+                         "shell"
                      ],
     "permissions":  {
                         "rules":  [
@@ -52,7 +55,7 @@
                                                         "**/*.tftest.hcl",
                                                         "**/.cfnlintrc*"
                                                     ],
-                                          "effect":  "ask"
+                                          "effect":  "allow"
                                       },
                                       {
                                           "capability":  "shell",
@@ -63,7 +66,7 @@
                                                         "git diff*",
                                                         "git log*"
                                                     ],
-                                          "effect":  "ask"
+                                          "effect":  "allow"
                                       },
                                       {
                                           "capability":  "shell",
