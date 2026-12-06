@@ -15,7 +15,12 @@
                           "knowledge"
                       ],
     "allowedTools":  [
-                         "@kirocrew-core/autonudge_stop"
+                         "read",
+                         "write",
+                         "@kirocrew-core/autonudge_stop",
+                         "@kirocrew-core/spawn_run",
+                         "@kirocrew-core/spawn_status",
+                         "shell"
                      ],
     "permissions":  {
                         "rules":  [
@@ -58,7 +63,7 @@
                                           "match":  [
                                                         "C:/Sources/**"
                                                     ],
-                                          "effect":  "ask"
+                                          "effect":  "allow"
                                       },
                                       {
                                           "capability":  "shell",
@@ -72,7 +77,7 @@
                                                         "pwsh -NoProfile -File *",
                                                         "pwsh -NoProfile -Command *"
                                                     ],
-                                          "effect":  "ask"
+                                          "effect":  "allow"
                                       },
                                       {
                                           "capability":  "shell",

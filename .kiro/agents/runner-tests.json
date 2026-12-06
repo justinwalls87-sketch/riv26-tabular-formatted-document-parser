@@ -64,7 +64,7 @@
                                                         "Invoke-ScriptAnalyzer*",
                                                         "tflint*"
                                                     ],
-                                          "effect":  "ask"
+                                          "effect":  "allow"
                                       },
                                       {
                                           "capability":  "shell",
